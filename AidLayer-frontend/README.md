@@ -1,6 +1,6 @@
-# 🎨 StellarAid Frontend
+# 🎨  AidLayer Frontend
 
-StellarAid, a decentralized donation platform built on Stellar. This interface enables users to donate to NGOs, track transactions transparently, and participate in volunteer activities with reward incentives.
+ AidLayer is a decentralized donation platform built on Stellar. This interface enables users to donate to NGOs, track transactions transparently, and participate in volunteer activities with reward incentives.
 
 ---
 
